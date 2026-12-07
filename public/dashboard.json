@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:58:02+08:00",
+  "generatedAt": "2026-12-07T08:05:37+08:00",
   "timezone": "Asia/Shanghai",
   "monthField": "created_at",
   "source": "淋浴房小程序业务系统",
@@ -5793,14 +5793,14 @@
         },
         {
           "month": "2026-12",
-          "applicationTotal": 145,
-          "effectiveTotal": 142,
+          "applicationTotal": 150,
+          "effectiveTotal": 147,
           "completedTotal": 62,
-          "pendingTotal": 80,
+          "pendingTotal": 85,
           "exceptionTotal": 1,
           "draftTotal": 2,
-          "quantityTotal": 147,
-          "completionRate": 0.4366,
+          "quantityTotal": 152,
+          "completionRate": 0.4218,
           "statuses": [
             {
               "code": "-20",
@@ -5820,7 +5820,7 @@
             {
               "code": "01",
               "name": "已提交",
-              "count": 68
+              "count": 73
             },
             {
               "code": "10",
@@ -5915,7 +5915,21 @@
               "quantity": 5
             },
             {
+              "name": "青岛瑞尔嘉",
+              "orders": 5,
+              "effective": 5,
+              "completed": 3,
+              "quantity": 5
+            },
+            {
               "name": "丽水宝诚",
+              "orders": 4,
+              "effective": 4,
+              "completed": 0,
+              "quantity": 4
+            },
+            {
+              "name": "运城智畅",
               "orders": 4,
               "effective": 4,
               "completed": 0,
@@ -5957,13 +5971,6 @@
               "quantity": 3
             },
             {
-              "name": "运城智畅",
-              "orders": 3,
-              "effective": 3,
-              "completed": 0,
-              "quantity": 3
-            },
-            {
               "name": "郑州吉时",
               "orders": 3,
               "effective": 3,
@@ -5975,13 +5982,6 @@
               "orders": 3,
               "effective": 3,
               "completed": 0,
-              "quantity": 3
-            },
-            {
-              "name": "青岛瑞尔嘉",
-              "orders": 3,
-              "effective": 3,
-              "completed": 3,
               "quantity": 3
             },
             {
@@ -6031,6 +6031,13 @@
               "orders": 2,
               "effective": 2,
               "completed": 1,
+              "quantity": 2
+            },
+            {
+              "name": "泸州福至",
+              "orders": 2,
+              "effective": 2,
+              "completed": 0,
               "quantity": 2
             },
             {
@@ -11020,12 +11027,12 @@
             {
               "code": "71",
               "name": "已付款",
-              "count": 2
+              "count": 1
             },
             {
               "code": "72",
               "name": "未知状态 72",
-              "count": 14
+              "count": 15
             }
           ],
           "dealers": [
@@ -11760,12 +11767,12 @@
             {
               "code": "71",
               "name": "已付款",
-              "count": 31
+              "count": 11
             },
             {
               "code": "72",
               "name": "未知状态 72",
-              "count": 31
+              "count": 51
             }
           ],
           "dealers": [
@@ -12536,13 +12543,13 @@
         },
         {
           "month": "2026-12",
-          "applicationTotal": 184,
-          "effectiveTotal": 182,
+          "applicationTotal": 210,
+          "effectiveTotal": 206,
           "completedTotal": 0,
-          "pendingTotal": 182,
+          "pendingTotal": 206,
           "exceptionTotal": 1,
-          "draftTotal": 1,
-          "quantityTotal": 183,
+          "draftTotal": 3,
+          "quantityTotal": 209,
           "completionRate": 0.0,
           "statuses": [
             {
@@ -12553,12 +12560,12 @@
             {
               "code": "00",
               "name": "待提交",
-              "count": 1
+              "count": 3
             },
             {
               "code": "01",
               "name": "已提交",
-              "count": 0
+              "count": 24
             },
             {
               "code": "10",
@@ -12598,15 +12605,22 @@
             {
               "code": "71",
               "name": "已付款",
-              "count": 36
+              "count": 29
             },
             {
               "code": "72",
               "name": "未知状态 72",
-              "count": 13
+              "count": 20
             }
           ],
           "dealers": [
+            {
+              "name": "越城一澜",
+              "orders": 11,
+              "effective": 11,
+              "completed": 0,
+              "quantity": 11
+            },
             {
               "name": "广州锦一方",
               "orders": 9,
@@ -12643,11 +12657,32 @@
               "quantity": 7
             },
             {
+              "name": "榆林融阔和",
+              "orders": 7,
+              "effective": 7,
+              "completed": 0,
+              "quantity": 7
+            },
+            {
               "name": "瑞安名杨",
               "orders": 7,
               "effective": 7,
               "completed": 0,
               "quantity": 7
+            },
+            {
+              "name": "德阳建宏",
+              "orders": 6,
+              "effective": 6,
+              "completed": 0,
+              "quantity": 6
+            },
+            {
+              "name": "柯桥悦盛",
+              "orders": 6,
+              "effective": 4,
+              "completed": 0,
+              "quantity": 6
             },
             {
               "name": "绵阳时中恒达",
@@ -12734,7 +12769,7 @@
               "quantity": 3
             },
             {
-              "name": "柯桥悦盛",
+              "name": "沭阳嘉之锦",
               "orders": 4,
               "effective": 4,
               "completed": 0,
@@ -12839,13 +12874,6 @@
               "quantity": 2
             },
             {
-              "name": "德阳建宏",
-              "orders": 2,
-              "effective": 2,
-              "completed": 0,
-              "quantity": 2
-            },
-            {
               "name": "扬中龙扬",
               "orders": 2,
               "effective": 2,
@@ -12881,13 +12909,6 @@
               "quantity": 2
             },
             {
-              "name": "沭阳嘉之锦",
-              "orders": 2,
-              "effective": 2,
-              "completed": 0,
-              "quantity": 2
-            },
-            {
               "name": "盐城星蓝",
               "orders": 2,
               "effective": 2,
@@ -12909,13 +12930,6 @@
               "quantity": 2
             },
             {
-              "name": "越城一澜",
-              "orders": 2,
-              "effective": 2,
-              "completed": 0,
-              "quantity": 2
-            },
-            {
               "name": "郑州吉时",
               "orders": 2,
               "effective": 2,
@@ -12931,6 +12945,13 @@
             },
             {
               "name": "临沂图兴",
+              "orders": 1,
+              "effective": 1,
+              "completed": 0,
+              "quantity": 1
+            },
+            {
+              "name": "丽水宝诚",
               "orders": 1,
               "effective": 1,
               "completed": 0,
@@ -12987,6 +13008,13 @@
             },
             {
               "name": "芜湖张越",
+              "orders": 1,
+              "effective": 1,
+              "completed": 0,
+              "quantity": 1
+            },
+            {
+              "name": "萧山方滔建材",
               "orders": 1,
               "effective": 1,
               "completed": 0,
@@ -14141,6 +14169,73 @@
             },
             {
               "name": "长兴森越建材",
+              "orders": 1,
+              "effective": 1,
+              "completed": 0,
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "month": "2026-12",
+          "applicationTotal": 1,
+          "effectiveTotal": 1,
+          "completedTotal": 0,
+          "pendingTotal": 1,
+          "exceptionTotal": 0,
+          "draftTotal": 0,
+          "quantityTotal": 1,
+          "completionRate": 0.0,
+          "statuses": [
+            {
+              "code": "-20",
+              "name": "已退回",
+              "count": 0
+            },
+            {
+              "code": "-10",
+              "name": "取消",
+              "count": 0
+            },
+            {
+              "code": "00",
+              "name": "待提交",
+              "count": 0
+            },
+            {
+              "code": "01",
+              "name": "已提交",
+              "count": 1
+            },
+            {
+              "code": "10",
+              "name": "待受理",
+              "count": 0
+            },
+            {
+              "code": "11",
+              "name": "已受理",
+              "count": 0
+            },
+            {
+              "code": "20",
+              "name": "生产中",
+              "count": 0
+            },
+            {
+              "code": "30",
+              "name": "已发货",
+              "count": 0
+            },
+            {
+              "code": "40",
+              "name": "完成",
+              "count": 0
+            }
+          ],
+          "dealers": [
+            {
+              "name": "永康镇宇",
               "orders": 1,
               "effective": 1,
               "completed": 0,
