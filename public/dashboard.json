@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:03:24+08:00",
+  "generatedAt": "2026-12-09T11:36:15+08:00",
   "timezone": "Asia/Shanghai",
   "monthField": "created_at",
   "source": "淋浴房小程序业务系统",
@@ -5793,14 +5793,14 @@
         },
         {
           "month": "2026-12",
-          "applicationTotal": 199,
-          "effectiveTotal": 192,
-          "completedTotal": 91,
-          "pendingTotal": 101,
+          "applicationTotal": 220,
+          "effectiveTotal": 214,
+          "completedTotal": 114,
+          "pendingTotal": 100,
           "exceptionTotal": 1,
-          "draftTotal": 6,
-          "quantityTotal": 203,
-          "completionRate": 0.474,
+          "draftTotal": 5,
+          "quantityTotal": 224,
+          "completionRate": 0.5327,
           "statuses": [
             {
               "code": "-20",
@@ -5815,12 +5815,12 @@
             {
               "code": "00",
               "name": "待提交",
-              "count": 6
+              "count": 5
             },
             {
               "code": "01",
               "name": "已提交",
-              "count": 92
+              "count": 94
             },
             {
               "code": "10",
@@ -5830,12 +5830,12 @@
             {
               "code": "11",
               "name": "已受理",
-              "count": 9
+              "count": 6
             },
             {
               "code": "20",
               "name": "出图完毕",
-              "count": 91
+              "count": 114
             },
             {
               "code": "30",
@@ -5846,10 +5846,10 @@
           "dealers": [
             {
               "name": "柯桥悦盛",
-              "orders": 13,
-              "effective": 13,
+              "orders": 16,
+              "effective": 16,
               "completed": 13,
-              "quantity": 13
+              "quantity": 16
             },
             {
               "name": "南昌英皇",
@@ -5862,42 +5862,49 @@
               "name": "昆山同齐",
               "orders": 11,
               "effective": 10,
-              "completed": 3,
+              "completed": 4,
               "quantity": 11
+            },
+            {
+              "name": "厦门卢盛贸易",
+              "orders": 10,
+              "effective": 10,
+              "completed": 7,
+              "quantity": 10
+            },
+            {
+              "name": "南宁品铸",
+              "orders": 8,
+              "effective": 6,
+              "completed": 5,
+              "quantity": 8
+            },
+            {
+              "name": "成都国太",
+              "orders": 8,
+              "effective": 8,
+              "completed": 3,
+              "quantity": 12
             },
             {
               "name": "曲靖广科",
               "orders": 8,
               "effective": 8,
-              "completed": 5,
+              "completed": 8,
               "quantity": 8
             },
             {
               "name": "汕头卫獭",
               "orders": 8,
               "effective": 8,
-              "completed": 2,
+              "completed": 7,
               "quantity": 8
-            },
-            {
-              "name": "南宁品铸",
-              "orders": 7,
-              "effective": 5,
-              "completed": 5,
-              "quantity": 7
             },
             {
               "name": "南通美筑",
               "orders": 7,
               "effective": 7,
               "completed": 5,
-              "quantity": 7
-            },
-            {
-              "name": "厦门卢盛贸易",
-              "orders": 7,
-              "effective": 7,
-              "completed": 7,
               "quantity": 7
             },
             {
@@ -5922,14 +5929,14 @@
               "quantity": 7
             },
             {
-              "name": "成都国太",
-              "orders": 6,
-              "effective": 6,
+              "name": "临海鹏烨",
+              "orders": 5,
+              "effective": 5,
               "completed": 0,
-              "quantity": 10
+              "quantity": 5
             },
             {
-              "name": "临海鹏烨",
+              "name": "晋江瑞家",
               "orders": 5,
               "effective": 5,
               "completed": 0,
@@ -5953,7 +5960,7 @@
               "name": "丽水宝诚",
               "orders": 4,
               "effective": 4,
-              "completed": 0,
+              "completed": 1,
               "quantity": 4
             },
             {
@@ -5964,14 +5971,35 @@
               "quantity": 4
             },
             {
+              "name": "普陀王梦洁",
+              "orders": 4,
+              "effective": 2,
+              "completed": 0,
+              "quantity": 4
+            },
+            {
+              "name": "武汉贵润",
+              "orders": 4,
+              "effective": 4,
+              "completed": 2,
+              "quantity": 4
+            },
+            {
               "name": "江阴丽珂建材",
               "orders": 4,
               "effective": 4,
-              "completed": 1,
+              "completed": 2,
               "quantity": 4
             },
             {
               "name": "运城智畅",
+              "orders": 4,
+              "effective": 4,
+              "completed": 0,
+              "quantity": 4
+            },
+            {
+              "name": "鹤壁胜隆",
               "orders": 4,
               "effective": 4,
               "completed": 0,
@@ -5999,13 +6027,6 @@
               "quantity": 3
             },
             {
-              "name": "普陀王梦洁",
-              "orders": 3,
-              "effective": 1,
-              "completed": 0,
-              "quantity": 3
-            },
-            {
               "name": "西安铂悦",
               "orders": 3,
               "effective": 3,
@@ -6027,13 +6048,6 @@
               "quantity": 3
             },
             {
-              "name": "鹤壁胜隆",
-              "orders": 3,
-              "effective": 3,
-              "completed": 0,
-              "quantity": 3
-            },
-            {
               "name": "东阳昊宇",
               "orders": 2,
               "effective": 2,
@@ -6044,14 +6058,14 @@
               "name": "南充煜阳",
               "orders": 2,
               "effective": 2,
-              "completed": 0,
+              "completed": 1,
               "quantity": 2
             },
             {
               "name": "大理恒铭",
               "orders": 2,
               "effective": 2,
-              "completed": 0,
+              "completed": 2,
               "quantity": 2
             },
             {
@@ -6065,14 +6079,7 @@
               "name": "德阳建宏",
               "orders": 2,
               "effective": 2,
-              "completed": 0,
-              "quantity": 2
-            },
-            {
-              "name": "武汉贵润",
-              "orders": 2,
-              "effective": 2,
-              "completed": 1,
+              "completed": 2,
               "quantity": 2
             },
             {
@@ -6148,7 +6155,7 @@
             {
               "name": "包头荣信至上",
               "orders": 1,
-              "effective": 0,
+              "effective": 1,
               "completed": 0,
               "quantity": 1
             },
@@ -6170,7 +6177,7 @@
               "name": "揭阳锦图",
               "orders": 1,
               "effective": 1,
-              "completed": 0,
+              "completed": 1,
               "quantity": 1
             },
             {
@@ -6192,6 +6199,13 @@
               "orders": 1,
               "effective": 1,
               "completed": 1,
+              "quantity": 1
+            },
+            {
+              "name": "株洲乐居",
+              "orders": 1,
+              "effective": 1,
+              "completed": 0,
               "quantity": 1
             },
             {
@@ -6223,6 +6237,13 @@
               "quantity": 1
             },
             {
+              "name": "瑞安名杨",
+              "orders": 1,
+              "effective": 1,
+              "completed": 0,
+              "quantity": 1
+            },
+            {
               "name": "益阳美沫",
               "orders": 1,
               "effective": 1,
@@ -6244,10 +6265,17 @@
               "quantity": 1
             },
             {
-              "name": "虎门品通",
+              "name": "缙云华艺",
               "orders": 1,
               "effective": 1,
               "completed": 0,
+              "quantity": 1
+            },
+            {
+              "name": "虎门品通",
+              "orders": 1,
+              "effective": 1,
+              "completed": 1,
               "quantity": 1
             },
             {
@@ -6268,7 +6296,7 @@
               "name": "龙岩卫通",
               "orders": 1,
               "effective": 1,
-              "completed": 0,
+              "completed": 1,
               "quantity": 1
             }
           ]
@@ -10347,12 +10375,12 @@
             {
               "code": "30",
               "name": "生产中",
-              "count": 16
+              "count": 15
             },
             {
               "code": "40",
               "name": "已发货",
-              "count": 7
+              "count": 8
             },
             {
               "code": "50",
@@ -11075,12 +11103,12 @@
             {
               "code": "30",
               "name": "生产中",
-              "count": 63
+              "count": 59
             },
             {
               "code": "40",
               "name": "已发货",
-              "count": 83
+              "count": 87
             },
             {
               "code": "50",
@@ -11805,7 +11833,7 @@
             {
               "code": "11",
               "name": "已受理",
-              "count": 14
+              "count": 7
             },
             {
               "code": "20",
@@ -11815,12 +11843,12 @@
             {
               "code": "30",
               "name": "生产中",
-              "count": 550
+              "count": 538
             },
             {
               "code": "40",
               "name": "已发货",
-              "count": 103
+              "count": 137
             },
             {
               "code": "50",
@@ -11830,17 +11858,17 @@
             {
               "code": "70",
               "name": "已报价",
-              "count": 47
+              "count": 48
             },
             {
               "code": "71",
               "name": "已付款",
-              "count": 10
+              "count": 8
             },
             {
               "code": "72",
               "name": "未知状态 72",
-              "count": 49
+              "count": 35
             }
           ],
           "dealers": [
@@ -12611,29 +12639,29 @@
         },
         {
           "month": "2026-12",
-          "applicationTotal": 257,
-          "effectiveTotal": 253,
+          "applicationTotal": 276,
+          "effectiveTotal": 274,
           "completedTotal": 0,
-          "pendingTotal": 253,
-          "exceptionTotal": 1,
-          "draftTotal": 3,
-          "quantityTotal": 256,
+          "pendingTotal": 274,
+          "exceptionTotal": 0,
+          "draftTotal": 2,
+          "quantityTotal": 275,
           "completionRate": 0.0,
           "statuses": [
             {
               "code": "-10",
               "name": "取消",
-              "count": 1
+              "count": 0
             },
             {
               "code": "00",
               "name": "待提交",
-              "count": 3
+              "count": 2
             },
             {
               "code": "01",
               "name": "已提交",
-              "count": 13
+              "count": 4
             },
             {
               "code": "10",
@@ -12643,7 +12671,7 @@
             {
               "code": "11",
               "name": "已受理",
-              "count": 65
+              "count": 60
             },
             {
               "code": "20",
@@ -12653,7 +12681,7 @@
             {
               "code": "30",
               "name": "生产中",
-              "count": 32
+              "count": 51
             },
             {
               "code": "40",
@@ -12668,17 +12696,17 @@
             {
               "code": "70",
               "name": "已报价",
-              "count": 78
+              "count": 85
             },
             {
               "code": "71",
               "name": "已付款",
-              "count": 21
+              "count": 29
             },
             {
               "code": "72",
               "name": "未知状态 72",
-              "count": 43
+              "count": 44
             }
           ],
           "dealers": [
@@ -12691,6 +12719,13 @@
             },
             {
               "name": "广州锦一方",
+              "orders": 11,
+              "effective": 11,
+              "completed": 0,
+              "quantity": 11
+            },
+            {
+              "name": "缙云华艺",
               "orders": 11,
               "effective": 11,
               "completed": 0,
@@ -12725,11 +12760,11 @@
               "quantity": 8
             },
             {
-              "name": "缙云华艺",
-              "orders": 8,
-              "effective": 8,
+              "name": "晋江瑞家",
+              "orders": 7,
+              "effective": 7,
               "completed": 0,
-              "quantity": 8
+              "quantity": 7
             },
             {
               "name": "普陀王梦洁",
@@ -12753,6 +12788,27 @@
               "quantity": 7
             },
             {
+              "name": "浦东兴卡",
+              "orders": 7,
+              "effective": 7,
+              "completed": 0,
+              "quantity": 7
+            },
+            {
+              "name": "淮北程昊",
+              "orders": 7,
+              "effective": 7,
+              "completed": 0,
+              "quantity": 7
+            },
+            {
+              "name": "温州阿创",
+              "orders": 7,
+              "effective": 7,
+              "completed": 0,
+              "quantity": 7
+            },
+            {
               "name": "瑞安名杨",
               "orders": 7,
               "effective": 7,
@@ -12763,13 +12819,6 @@
               "name": "柯桥悦盛",
               "orders": 6,
               "effective": 6,
-              "completed": 0,
-              "quantity": 6
-            },
-            {
-              "name": "温州阿创",
-              "orders": 6,
-              "effective": 5,
               "completed": 0,
               "quantity": 6
             },
@@ -12802,6 +12851,13 @@
               "quantity": 5
             },
             {
+              "name": "南昌英皇",
+              "orders": 5,
+              "effective": 5,
+              "completed": 0,
+              "quantity": 5
+            },
+            {
               "name": "南通美筑",
               "orders": 5,
               "effective": 5,
@@ -12817,20 +12873,6 @@
             },
             {
               "name": "沈阳乐乐",
-              "orders": 5,
-              "effective": 5,
-              "completed": 0,
-              "quantity": 5
-            },
-            {
-              "name": "浦东兴卡",
-              "orders": 5,
-              "effective": 5,
-              "completed": 0,
-              "quantity": 5
-            },
-            {
-              "name": "淮北程昊",
               "orders": 5,
               "effective": 5,
               "completed": 0,
@@ -12867,7 +12909,7 @@
             {
               "name": "厚街立旭",
               "orders": 4,
-              "effective": 3,
+              "effective": 4,
               "completed": 0,
               "quantity": 4
             },
@@ -12900,13 +12942,6 @@
               "quantity": 4
             },
             {
-              "name": "南昌英皇",
-              "orders": 3,
-              "effective": 3,
-              "completed": 0,
-              "quantity": 3
-            },
-            {
               "name": "延安凰旭",
               "orders": 3,
               "effective": 3,
@@ -12917,13 +12952,6 @@
               "name": "扬州宏量",
               "orders": 3,
               "effective": 2,
-              "completed": 0,
-              "quantity": 3
-            },
-            {
-              "name": "晋江瑞家",
-              "orders": 3,
-              "effective": 3,
               "completed": 0,
               "quantity": 3
             },
@@ -12942,11 +12970,25 @@
               "quantity": 3
             },
             {
+              "name": "郑州吉时",
+              "orders": 3,
+              "effective": 3,
+              "completed": 0,
+              "quantity": 3
+            },
+            {
               "name": "靖江何红军",
               "orders": 3,
               "effective": 3,
               "completed": 0,
               "quantity": 3
+            },
+            {
+              "name": "万州诚臻居",
+              "orders": 2,
+              "effective": 2,
+              "completed": 0,
+              "quantity": 2
             },
             {
               "name": "北京城投贸易",
@@ -13005,6 +13047,13 @@
               "quantity": 2
             },
             {
+              "name": "漳州恩创",
+              "orders": 2,
+              "effective": 2,
+              "completed": 0,
+              "quantity": 2
+            },
+            {
               "name": "盐城星蓝",
               "orders": 2,
               "effective": 2,
@@ -13040,20 +13089,6 @@
               "quantity": 2
             },
             {
-              "name": "郑州吉时",
-              "orders": 2,
-              "effective": 2,
-              "completed": 0,
-              "quantity": 2
-            },
-            {
-              "name": "万州诚臻居",
-              "orders": 1,
-              "effective": 1,
-              "completed": 0,
-              "quantity": 1
-            },
-            {
               "name": "临沂图兴",
               "orders": 1,
               "effective": 1,
@@ -13075,14 +13110,14 @@
               "quantity": 1
             },
             {
-              "name": "滨海御沣源",
+              "name": "揭阳锦图",
               "orders": 1,
               "effective": 1,
               "completed": 0,
               "quantity": 1
             },
             {
-              "name": "漳州恩创",
+              "name": "滨海御沣源",
               "orders": 1,
               "effective": 1,
               "completed": 0,
@@ -13139,6 +13174,13 @@
             },
             {
               "name": "长兴森越建材",
+              "orders": 1,
+              "effective": 1,
+              "completed": 0,
+              "quantity": 1
+            },
+            {
+              "name": "顺德华威达",
               "orders": 1,
               "effective": 1,
               "completed": 0,
